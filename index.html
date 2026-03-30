@@ -88,73 +88,7 @@
 <li>New devices can join the network in <strong>Install mode</strong>, but not in <strong>Operation mode</strong>.</li>
 <li>The host may allow new devices to join the network during operation by changing the mode from <strong>Operation mode</strong> to <strong>Install mode</strong>.</li>
 </ul>
-<table>
-<thead>
-<tr>
-<th>Field</th>
-<th>Description</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>API Type ID</td>
-<td><code>0x01</code></td>
-</tr>
-<tr>
-<td>Message Name</td>
-<td>Set Coordinator</td>
-</tr>
-<tr>
-<td>Message Type</td>
-<td>Command</td>
-</tr>
-<tr>
-<td>Direction</td>
-<td>Host → HBee24 (Coordinator)</td>
-</tr>
-<tr>
-<td>Mode 1</td>
-<td>Install mode</td>
-</tr>
-<tr>
-<td>Mode 2</td>
-<td>Operation mode</td>
-</tr>
-<tr>
-<td>Join Permission</td>
-<td>Allowed only in Install mode</td>
-</tr>
-<tr>
-<td>Note</td>
-<td>To allow a new device to join during operation, the host must switch the coordinator to Install mode.</td>
-</tr>
-</tbody>
-</table>
 <h4 id="payload">Payload</h4>
-<table>
-<thead>
-<tr>
-<th>Byte</th>
-<th>Field</th>
-<th style="text-align: right;">Size</th>
-<th>Description</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>0</td>
-<td>API Type ID</td>
-<td style="text-align: right;">1 byte</td>
-<td><code>0x01</code></td>
-</tr>
-<tr>
-<td>1</td>
-<td>Mode</td>
-<td style="text-align: right;">1 byte</td>
-<td><code>0x00</code>: Operation mode, <code>0x01</code>: Install mode</td>
-</tr>
-</tbody>
-</table>
 <table style="border-collapse: collapse; width: 100%;">
   <thead>
     <tr>
@@ -262,5 +196,5 @@
 
 <!--
 MkDocs version : 1.6.1
-Build Date UTC : 2026-03-30 01:55:05.375887+00:00
+Build Date UTC : 2026-03-30 01:57:45.020348+00:00
 -->
